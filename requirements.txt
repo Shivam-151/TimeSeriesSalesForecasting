@@ -1,0 +1,50 @@
+# ==============================================================
+# TimeSeriesForecasting - Project Dependencies
+# ==============================================================
+
+# --- Core Data Handling ---
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+
+# --- Visualization ---
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# --- Statistical Time Series ---
+statsmodels>=0.14.0
+pmdarima>=2.0.4
+
+# --- Facebook Prophet ---
+prophet>=1.1.5
+
+# --- Machine Learning ---
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+xgboost>=2.0.3
+
+# --- Deep Learning (LSTM) ---
+tensorflow>=2.16.0
+keras>=3.0.0
+
+# --- Hyperparameter Tuning ---
+optuna>=3.6.0
+
+# --- Explainability ---
+shap>=0.45.0
+
+# --- Web Application ---
+streamlit>=1.32.0
+
+# --- Utilities ---
+joblib>=1.3.0
+python-dateutil>=2.9.0
+tqdm>=4.66.0
+
+# --- PDF Report Export ---
+fpdf2>=2.7.9
+kaleido>=0.2.1
+
+# --- Logging / Config ---
+pyyaml>=6.0.1
